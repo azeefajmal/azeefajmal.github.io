@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Academic website of Azeef Parayil Ajmal, Lecturer in Mathematics at Western Sydney University.">
+  <title>Azeef Parayil Ajmal | Mathematics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home">APA<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#teaching">Teaching</a>
+      <a class="nav-contact" href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">MATHEMATICS · RESEARCH · TEACHING</p>
+        <h1>Azeef Parayil<br><span>Ajmal</span></h1>
+        <p class="role">Lecturer in Mathematics</p>
+        <p class="institution">Western Sydney University · Australia</p>
+        <p class="intro">Welcome to my academic website. Here you can find information about my research, publications, teaching and academic activities.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#research">Explore my research</a>
+          <a class="button secondary" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Decorative mathematical notation">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="math-symbol sigma">∑</div>
+        <div class="math-symbol integral">∫</div>
+        <div class="math-symbol pi">π</div>
+        <div class="math-symbol infinity">∞</div>
+        <div class="art-caption">A world of ideas<br>connected by mathematics.</div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">A LITTLE ABOUT ME</p>
+        <h2>About</h2>
+      </div>
+      <div class="section-body">
+        <p class="lead">I am a Lecturer in Mathematics at Western Sydney University.</p>
+        <p>This website brings together my academic profile, research interests, publications and teaching resources. Further details will be added as the site develops.</p>
+        <p class="edit-note">Personalise this section with a short biography, academic background, awards and professional experience.</p>
+      </div>
+    </section>
+
+    <section class="section tinted" id="research">
+      <div class="section-heading">
+        <p class="eyebrow">QUESTIONS & IDEAS</p>
+        <h2>Research</h2>
+      </div>
+      <div class="section-body">
+        <p class="lead">Research interests</p>
+        <p>Add a concise description of your research areas here. You might include your main mathematical fields, current problems and collaborations.</p>
+        <div class="topic-list">
+          <span>Research area 01</span><span>Research area 02</span><span>Research area 03</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="publications">
+      <div class="section-heading">
+        <p class="eyebrow">SELECTED WORK</p>
+        <h2>Publications</h2>
+      </div>
+      <div class="section-body">
+        <p>My publications and preprints will be listed here.</p>
+        <div class="placeholder-card">
+          <span class="card-index">01</span>
+          <div><strong>Publication details to be added</strong><p>Author(s), title, journal or preprint, year, and a link to the paper.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tinted" id="teaching">
+      <div class="section-heading">
+        <p class="eyebrow">LEARNING MATHEMATICS</p>
+        <h2>Teaching</h2>
+      </div>
+      <div class="section-body">
+        <p>Information about courses, lecture notes, tutorials and other teaching resources will appear here.</p>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-heading">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2>Contact</h2>
+      </div>
+      <div class="section-body">
+        <p>For academic enquiries, collaboration or questions about my work, please get in touch.</p>
+        <p class="institution">Western Sydney University · Australia</p>
+        <p class="edit-note">Add your preferred academic email address and office details here.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© <span id="year"></span> Azeef Parayil Ajmal</span>
+    <span>Mathematics · Western Sydney University</span>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
