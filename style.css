@@ -1,0 +1,37 @@
+* { box-sizing: border-box; }
+:root { --ink: #29271f; --muted: #716d63; --accent: #743b35; --rule: #d9d2c5; --paper: #fcfbf7; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #efede7; color: var(--ink); font-family: Georgia, "Times New Roman", serif; line-height: 1.72; }
+.page { max-width: 980px; margin: 30px auto; padding: 0 72px; background: var(--paper); box-shadow: 0 5px 28px rgba(40,35,25,.07); }
+.masthead { text-align: center; padding: 55px 0 27px; border-bottom: 1px solid var(--rule); }
+.affiliation { margin: 0; color: var(--muted); font: 11px/1.5 Arial, sans-serif; text-transform: uppercase; letter-spacing: .16em; }
+h1 { margin: 15px 0 2px; font-size: clamp(2.35rem, 5vw, 3.45rem); line-height: 1.13; font-weight: normal; letter-spacing: -.035em; }
+.position { margin: 8px 0 0; font-size: 1.15rem; font-style: italic; }
+.university { margin: 1px 0 0; color: var(--muted); font-size: .96rem; }
+.ornament { color: var(--accent); margin: 17px 0 15px; font-size: .95rem; }
+nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 26px; }
+nav a { color: #4e493f; text-decoration: none; font-size: .96rem; }
+nav a:hover, a:hover { color: var(--accent); }
+.intro { display: grid; grid-template-columns: 175px 1fr; gap: 42px; padding: 48px 0 43px; border-bottom: 1px solid var(--rule); }
+.profile-note { text-align: center; }
+.monogram { height: 175px; display: grid; place-items: center; border: 1px solid #d7cfbf; background: #f1eee6; color: #8a7e6a; font-size: 2.5rem; letter-spacing: .08em; }
+.profile-note p { color: var(--muted); font-size: .82rem; font-style: italic; line-height: 1.5; }
+h2 { color: var(--accent); font-size: 1.55rem; font-weight: normal; margin: 0 0 16px; }
+p { margin: 0 0 13px; }
+.lead { font-size: 1.12rem; }
+.small-note, .section-intro { color: var(--muted); font-size: .91rem; font-style: italic; }
+.section { padding: 34px 0 31px; border-bottom: 1px solid var(--rule); }
+.papers { padding-left: 23px; }
+.papers li { padding-left: 5px; margin: 0 0 17px; }
+.papers strong { font-weight: bold; }
+a { color: var(--accent); }
+footer { padding: 23px 0 31px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; color: var(--muted); font-size: .82rem; font-style: italic; }
+@media (max-width: 680px) {
+ .page { margin: 0; padding: 0 24px; }
+ .masthead { padding-top: 38px; }
+ nav { gap: 12px 19px; }
+ .intro { grid-template-columns: 1fr; gap: 18px; }
+ .profile-note { max-width: 175px; }
+ footer { display: block; }
+ footer span + span { display: block; margin-top: 5px; }
+}
